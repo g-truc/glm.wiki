@@ -1,4 +1,5 @@
 * [GLM 0.9.8 manual](http://glm.g-truc.net/0.9.8/glm-0.9.8.pdf)
+* [GLM 0.9.8 API documentation](http://glm.g-truc.net/0.9.8/api/index.html)
 * [Stack Overflow](http://stackoverflow.com/search?q=GLM)
 * GLSL documentation:
  1. [GLSL Specification](https://www.opengl.org/registry/doc/GLSLangSpec.4.50.diff.pdf)
