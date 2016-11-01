@@ -1,4 +1,4 @@
-```
+```cpp
 #include <glm/vec3.hpp>// glm::vec3
 #include <glm/geometric.hpp>// glm::cross, glm::normalize
 void computeNormal(triangle & Triangle)
